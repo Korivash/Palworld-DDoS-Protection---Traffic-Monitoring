@@ -21,8 +21,8 @@ During installation, make sure to select the option "Install Npcap in WinPcap AP
 
 # Step 2: Clone the Repository
 Clone the repository to your local machine:
-git clone https://github.com/yourusername/palworld-ddos-protection.git
-cd palworld-ddos-protection
+git clone https://github.com/Korivash/Palworld-DDoS-Protection---Traffic-Monitoring.git
+cd Palworld-DDoS-Protection---Traffic-Monitoring
 
 # Step 3: Set Up the Configuration
 Edit the main.py file to update the following configuration parameters:
